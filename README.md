@@ -1,7 +1,7 @@
 ## Canvas Task Extraction: Interaction Design
 
 ## README 
-Prose Word Count: 400 words (excluding headings, links, and code blocks)
+Prose Word Count: 300 words (excluding headings, links, and code blocks)
 
 ### Project Status:
 
